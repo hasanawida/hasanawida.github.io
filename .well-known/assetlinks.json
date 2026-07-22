@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.hasanawida.twa",
+        "sha256_cert_fingerprints": ["C6:0A:08:FF:E6:E0:9B:05:EB:F2:0C:64:8E:BD:0B:EA:2B:38:EB:9A:5A:BA:4D:4F:B2:70:2D:AA:73:E0:49:82"]
+      }
+    }]
